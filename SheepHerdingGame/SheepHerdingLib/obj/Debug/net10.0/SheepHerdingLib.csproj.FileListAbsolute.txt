@@ -1,0 +1,12 @@
+/app/SheepHerdingGame/SheepHerdingLib/bin/Debug/net10.0/SheepHerdingLib.deps.json
+/app/SheepHerdingGame/SheepHerdingLib/bin/Debug/net10.0/SheepHerdingLib.dll
+/app/SheepHerdingGame/SheepHerdingLib/bin/Debug/net10.0/SheepHerdingLib.pdb
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.GeneratedMSBuildEditorConfig.editorconfig
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.AssemblyInfoInputs.cache
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.AssemblyInfo.cs
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.csproj.CoreCompileInputs.cache
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.sourcelink.json
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.dll
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/refint/SheepHerdingLib.dll
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/SheepHerdingLib.pdb
+/app/SheepHerdingGame/SheepHerdingLib/obj/Debug/net10.0/ref/SheepHerdingLib.dll
